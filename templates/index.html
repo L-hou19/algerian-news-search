@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="{{ 'ar' if lang == 'ar' else 'fr' }}" dir="{{ 'rtl' if lang == 'ar' else 'ltr' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Algerian News Search</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">INFORMATION RETRIEVAL · FRANÇAIS / العربية</p>
+      <h1>Algerian News Search</h1>
+      <p class="intro">Search collected news articles and compare retrieval methods and preprocessing.</p>
+    </header>
+
+    <form class="search-panel" action="{{ url_for('home') }}" method="get">
+      <label class="query-label" for="q">Search query</label>
+      <div class="query-row">
+        <input id="q" name="q" type="search" value="{{ query }}"
+               placeholder="e.g. Sonatrach gaz" maxlength="300" autocomplete="off">
+        <button type="submit">Search</button>
+      </div>
+      <div class="filters">
+        <label>Language
+          <select name="lang" onchange="this.form.submit()">
+            <option value="fr" {{ 'selected' if lang == 'fr' else '' }}>French</option>
+            <option value="ar" {{ 'selected' if lang == 'ar' else '' }}>Arabic</option>
+          </select>
+        </label>
+        <label>Method
+          <select name="method">
+            <option value="bm25" {{ 'selected' if method == 'bm25' else '' }}>BM25</option>
+            <option value="tfidf" {{ 'selected' if method == 'tfidf' else '' }}>TF-IDF + cosine</option>
+            <option value="boolean" {{ 'selected' if method == 'boolean' else '' }}>Boolean</option>
+          </select>
+        </label>
+        <label>Preprocessing
+          <select name="preset">
+            {% for item in presets %}
+              <option value="{{ item }}" {{ 'selected' if preset == item else '' }}>{{ item }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label>Results
+          <select name="limit">
+            {% for n in (5, 10, 20, 50) %}
+              <option value="{{ n }}" {{ 'selected' if limit == n else '' }}>{{ n }}</option>
+            {% endfor %}
+          </select>
+        </label>
+      </div>
+      <p class="hint">Boolean operators are uppercase: <code>AND</code>, <code>OR</code>, <code>NOT</code>. Parentheses are supported.</p>
+    </form>
+
+    {% if error %}
+      <div class="notice" role="status">{{ error }}</div>
+    {% endif %}
+
+    {% if query and results %}
+      <section class="results-heading" aria-live="polite">
+        <h2>{{ results|length }} results for “{{ query }}”</h2>
+        <span>{{ method|upper }} · {{ preset }} · {{ '%.2f'|format(elapsed_ms) }} ms</span>
+      </section>
+      <section class="results-list">
+        {% for result in results %}
+          <article class="result-card">
+            <div class="result-topline">
+              <span class="rank">{{ loop.index }}</span>
+              <span class="meta">{{ result.source }}{% if result.date %} · {{ result.date }}{% endif %}{% if result.category %} · {{ result.category }}{% endif %}</span>
+              {% if result.score is not none %}<span class="score">{{ '%.4f'|format(result.score) }}</span>{% endif %}
+            </div>
+            <h3><a href="{{ result.url }}" target="_blank" rel="noopener noreferrer">{{ result.title }}</a></h3>
+            {% if result.excerpt %}<p class="excerpt">{{ result.excerpt }}{% if result.excerpt|length >= 300 %}…{% endif %}</p>{% endif %}
+          </article>
+        {% endfor %}
+      </section>
+    {% elif not query %}
+      <section class="welcome-card">
+        <h2>Search the collection</h2>
+        <p>Enter a topic or entity to retrieve articles from the French or Arabic indexes.</p>
+      </section>
+    {% endif %}
+    <footer>Course project · Algerian news corpus</footer>
+  </main>
+</body>
+</html>

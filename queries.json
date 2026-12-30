@@ -1,0 +1,126 @@
+{
+  "fr": [
+    {
+      "id": "fr01",
+      "text": "Sonatrach gaz",
+      "boolean": "Sonatrach AND gaz",
+      "type": "entity"
+    },
+    {
+      "id": "fr02",
+      "text": "Sahara occidental Polisario",
+      "boolean": "Sahara AND Polisario",
+      "type": "medium"
+    },
+    {
+      "id": "fr03",
+      "text": "équipe nationale football qualification",
+      "boolean": "(football OR sélection) AND (qualification OR éliminatoires)",
+      "type": "medium"
+    },
+    {
+      "id": "fr04",
+      "text": "Air Algérie billets",
+      "boolean": "Air AND billets",
+      "type": "short"
+    },
+    {
+      "id": "fr05",
+      "text": "pension retraités France Algérie",
+      "boolean": "(pension OR retraités) AND France",
+      "type": "medium"
+    },
+    {
+      "id": "fr06",
+      "text": "cybersécurité protection des données",
+      "boolean": "cybersécurité AND données",
+      "type": "medium"
+    },
+    {
+      "id": "fr07",
+      "text": "déploiement de l'armée algérienne au Niger",
+      "boolean": "Niger AND (armée OR ANP)",
+      "type": "long"
+    },
+    {
+      "id": "fr08",
+      "text": "festival cinéma culture",
+      "boolean": "festival AND (cinéma OR film)",
+      "type": "medium"
+    },
+    {
+      "id": "fr09",
+      "text": "prix du pétrole",
+      "boolean": "pétrole AND prix",
+      "type": "short"
+    },
+    {
+      "id": "fr10",
+      "text": "tunnels Kherrata Béjaïa",
+      "boolean": "tunnels AND Kherrata",
+      "type": "entity"
+    }
+  ],
+  "ar": [
+    {
+      "id": "ar01",
+      "text": "الكاف كأس أمم أفريقيا",
+      "boolean": "الكاف AND كأس",
+      "type": "medium"
+    },
+    {
+      "id": "ar02",
+      "text": "الجيش الوطني الشعبي",
+      "boolean": "الجيش AND الشعبي",
+      "type": "medium"
+    },
+    {
+      "id": "ar03",
+      "text": "عطاف التعاون الثنائي",
+      "boolean": "عطاف AND التعاون",
+      "type": "medium"
+    },
+    {
+      "id": "ar04",
+      "text": "المخدرات",
+      "boolean": "المخدرات",
+      "type": "short"
+    },
+    {
+      "id": "ar05",
+      "text": "الوزير الأول الرئيس العراقي",
+      "boolean": "الوزير AND العراقي",
+      "type": "long"
+    },
+    {
+      "id": "ar06",
+      "text": "الصحراء الغربية البوليساريو",
+      "boolean": "الصحراء AND البوليساريو",
+      "type": "medium"
+    },
+    {
+      "id": "ar07",
+      "text": "أسعار النفط",
+      "boolean": "النفط AND أسعار",
+      "type": "short"
+    },
+    {
+      "id": "ar08",
+      "text": "المنتخب الوطني مباراة",
+      "boolean": "المنتخب AND مباراة",
+      "type": "medium"
+    },
+    {
+      "id": "ar09",
+      "text": "وزارة التربية الامتحانات",
+      "boolean": "التربية AND الامتحانات",
+      "type": "medium"
+    },
+    {
+      "id": "ar10",
+      "text": "سفير قطر سنغافورة",
+      "boolean": "سفير AND (قطر OR سنغافورة)",
+      "type": "entity"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+query_id,query,doc_id,relevant
+fr01,Sonatrach gaz,813d053a0d1d,1
+fr01,Sonatrach gaz,43913285477f,1
+fr01,Sonatrach gaz,1df74abd4400,1
+fr01,Sonatrach gaz,9d082a673f15,1
+fr01,Sonatrach gaz,432211a3d94b,1
+fr01,Sonatrach gaz,04b6ff1de6f7,1
+fr01,Sonatrach gaz,e1f63ca4fe77,1
+fr01,Sonatrach gaz,757e9a0b6732,0
+fr01,Sonatrach gaz,92e92d34167f,1
+fr01,Sonatrach gaz,b97db9f8bf22,1
+fr01,Sonatrach gaz,adf6bc640b72,1
+fr01,Sonatrach gaz,8f88432546dd,0
+fr01,Sonatrach gaz,5dcf0a039cd4,1
+fr01,Sonatrach gaz,8300ba28a7a1,1
+fr01,Sonatrach gaz,c212bbe8ed1b,1
+fr01,Sonatrach gaz,7ed932754496,0
+fr01,Sonatrach gaz,fc5500e17637,1
+fr01,Sonatrach gaz,ff4f0fcb8c49,1
+fr01,Sonatrach gaz,810952da7165,1
+fr02,Sahara occidental Polisario,323d7017821d,1
+fr02,Sahara occidental Polisario,6cdf071820fa,1
+fr02,Sahara occidental Polisario,d4e73700e36c,0
+fr02,Sahara occidental Polisario,e77493ed232b,0
+fr02,Sahara occidental Polisario,30221723fc46,1
+fr02,Sahara occidental Polisario,efb6f952fbc2,1
+fr02,Sahara occidental Polisario,6e5c8959a6f6,1
+fr02,Sahara occidental Polisario,9662bdcc7f8e,1
+fr02,Sahara occidental Polisario,e72c7d1b7960,1
+fr02,Sahara occidental Polisario,e13d43bcb61a,1
+fr02,Sahara occidental Polisario,0c572c6532b4,1
+fr02,Sahara occidental Polisario,358d461312fb,1
+fr02,Sahara occidental Polisario,e334ba1abadb,1
+fr03,équipe nationale football qualification,a1cd3108075b,1
+fr03,équipe nationale football qualification,1b457f7ecfd8,1
+fr03,équipe nationale football qualification,66649769e4c4,1
+fr03,équipe nationale football qualification,17992b0e3d69,0
+fr03,équipe nationale football qualification,beda81e1c780,1
+fr03,équipe nationale football qualification,86eee714bb8f,1
+fr03,équipe nationale football qualification,6c137e56144a,1
+fr03,équipe nationale football qualification,81b36a1aee68,1
+fr03,équipe nationale football qualification,c1c03f56930c,1
+fr03,équipe nationale football qualification,6989aafaa5b5,0
+fr03,équipe nationale football qualification,702540dae79e,1
+fr03,équipe nationale football qualification,f806c4c31dd2,1
+fr03,équipe nationale football qualification,ff09d2b914ce,1
+fr03,équipe nationale football qualification,c9f67947e333,1
+fr03,équipe nationale football qualification,2ee9a6d485e4,0
+fr03,équipe nationale football qualification,b251d6b4e0af,0
+fr03,équipe nationale football qualification,11e582ca80cd,1
+fr03,équipe nationale football qualification,effb30f12dd1,1
+fr03,équipe nationale football qualification,51817aa4a226,1
+fr03,équipe nationale football qualification,9eabe371702c,1
+fr03,équipe nationale football qualification,d5049c2e44e1,1
+fr03,équipe nationale football qualification,d4c238d329a9,1
+fr03,équipe nationale football qualification,ed635a52590a,1
+fr03,équipe nationale football qualification,eea05587122f,1
+fr03,équipe nationale football qualification,c9c9097ca719,1
+fr03,équipe nationale football qualification,d570f4ced0db,1
+fr03,équipe nationale football qualification,9437b1d268b1,1
+fr03,équipe nationale football qualification,dfc8945c2b99,1
+fr04,Air Algérie billets,edae1b9ec8c6,1
+fr04,Air Algérie billets,c65782f8dc97,1
+fr04,Air Algérie billets,769f49d3a9c6,1
+fr04,Air Algérie billets,bbfb7e873ad5,1
+fr04,Air Algérie billets,34a8608da5a4,1
+fr04,Air Algérie billets,935c423bd4f8,1
+fr04,Air Algérie billets,e75546cf94be,1
+fr04,Air Algérie billets,d4117cb8be0f,1
+fr04,Air Algérie billets,8b26bd519918,1
+fr04,Air Algérie billets,656d3ad98934,1
+fr04,Air Algérie billets,5fb5dbf95f95,1
+fr04,Air Algérie billets,34dfb660e4ed,1
+fr04,Air Algérie billets,65663847eef2,0
+fr04,Air Algérie billets,5f65a9a4ac6f,0
+fr04,Air Algérie billets,ecf05627e7f2,0
+fr04,Air Algérie billets,deb103d20d7c,0
+fr05,pension retraités France Algérie,97a4a13004c4,0
+fr05,pension retraités France Algérie,2ee5fb220831,0
+fr05,pension retraités France Algérie,3411bd712073,0
+fr05,pension retraités France Algérie,a44352d819d0,0
+fr05,pension retraités France Algérie,77a641f2677e,0
+fr05,pension retraités France Algérie,0ac7091f52de,0
+fr05,pension retraités France Algérie,dc0d8a78872e,1
+fr05,pension retraités France Algérie,958fbacb44e3,1
+fr05,pension retraités France Algérie,543f0a4a56c7,0
+fr05,pension retraités France Algérie,b5bdf3392ce9,0
+fr05,pension retraités France Algérie,c773e694ff78,1
+fr05,pension retraités France Algérie,492f41b7812c,1
+fr05,pension retraités France Algérie,e4d67b6ecd92,1
+fr05,pension retraités France Algérie,7ee7b53854c9,0
+fr05,pension retraités France Algérie,0d7257321826,0
+fr05,pension retraités France Algérie,373fc4958d73,0
+fr05,pension retraités France Algérie,5eb8d98cbeaf,0
+fr05,pension retraités France Algérie,ecf05627e7f2,0
+fr05,pension retraités France Algérie,7487f863dc27,0
+fr05,pension retraités France Algérie,b4d1e59f17dd,0
+fr05,pension retraités France Algérie,6e1619510ea4,0
+fr06,cybersécurité protection des données,449d616398fb,0
+fr06,cybersécurité protection des données,747d279897c6,0
+fr06,cybersécurité protection des données,e13a6968cd3d,1
+fr06,cybersécurité protection des données,c905ee4d149b,0
+fr06,cybersécurité protection des données,bab8e24bdea2,1
+fr06,cybersécurité protection des données,3aac5446c7dc,1
+fr06,cybersécurité protection des données,50e65acac15e,1
+fr06,cybersécurité protection des données,996b596e43d6,1
+fr06,cybersécurité protection des données,c35d41316b76,1
+fr06,cybersécurité protection des données,b13927dee466,0
+fr06,cybersécurité protection des données,b1f5b44e060a,1
+fr06,cybersécurité protection des données,4873d777e097,0
+fr06,cybersécurité protection des données,431babe66297,0
+fr06,cybersécurité protection des données,b73b2843473c,1
+fr06,cybersécurité protection des données,07f1202fcbce,1
+fr06,cybersécurité protection des données,f176e1c4bc09,1
+fr06,cybersécurité protection des données,0172c031c9f3,0
+fr06,cybersécurité protection des données,34e11ceb41ff,1
+fr06,cybersécurité protection des données,a64d8770b0cc,1
+fr06,cybersécurité protection des données,c3e1dad0467d,0
+fr06,cybersécurité protection des données,6c2b66262574,0
+fr07,déploiement de l'armée algérienne au Niger,a98c4bc91f22,1
+fr07,déploiement de l'armée algérienne au Niger,e9636b23bca4,1
+fr07,déploiement de l'armée algérienne au Niger,a0b80b7c54b9,1
+fr07,déploiement de l'armée algérienne au Niger,0ffc7da442db,1
+fr07,déploiement de l'armée algérienne au Niger,08a69007f796,1
+fr07,déploiement de l'armée algérienne au Niger,de329829c0f6,1
+fr07,déploiement de l'armée algérienne au Niger,a69c261705a1,0
+fr07,déploiement de l'armée algérienne au Niger,3e6fa58b4453,1
+fr07,déploiement de l'armée algérienne au Niger,b90449dac535,1
+fr07,déploiement de l'armée algérienne au Niger,3f9d8bf0a30c,1
+fr07,déploiement de l'armée algérienne au Niger,a996e45a9ccc,1
+fr07,déploiement de l'armée algérienne au Niger,ed13abbe253b,1
+fr07,déploiement de l'armée algérienne au Niger,58303768d9ed,1
+fr07,déploiement de l'armée algérienne au Niger,105b306ca7a5,1
+fr07,déploiement de l'armée algérienne au Niger,c46beb41b2a5,1
+fr07,déploiement de l'armée algérienne au Niger,c07a2ac87194,1
+fr07,déploiement de l'armée algérienne au Niger,33616bfd8c8c,0
+fr07,déploiement de l'armée algérienne au Niger,6d5c49c0db67,1
+fr07,déploiement de l'armée algérienne au Niger,30899f52ae47,1
+fr08,festival cinéma culture,cd178db7d110,1
+fr08,festival cinéma culture,802d3d4d03aa,1
+fr08,festival cinéma culture,898f747199d8,1
+fr08,festival cinéma culture,70e6bb5b33ce,1
+fr08,festival cinéma culture,9a987df042a9,1
+fr08,festival cinéma culture,b9cb8f7bf435,1
+fr08,festival cinéma culture,8b58bd60aaa9,1
+fr08,festival cinéma culture,54dc88a9cca1,0
+fr08,festival cinéma culture,77b3dd7557c9,1
+fr08,festival cinéma culture,14c442158faa,1
+fr08,festival cinéma culture,0cb4cfb798e9,1
+fr08,festival cinéma culture,49d68cdf3df6,1
+fr08,festival cinéma culture,86f4fb8f3681,1
+fr08,festival cinéma culture,fe1cfd854c0f,0
+fr09,prix du pétrole,77324c424301,0
+fr09,prix du pétrole,8f976d420054,0
+fr09,prix du pétrole,813d053a0d1d,0
+fr09,prix du pétrole,f81ac997b96a,0
+fr09,prix du pétrole,1df74abd4400,1
+fr09,prix du pétrole,f842e3e2eb00,0
+fr09,prix du pétrole,432211a3d94b,0
+fr09,prix du pétrole,e4f136c2f859,0
+fr09,prix du pétrole,92e92d34167f,0
+fr09,prix du pétrole,8638538556ad,1
+fr09,prix du pétrole,0eaa6fbc92a5,1
+fr09,prix du pétrole,f8f58fc7668b,1
+fr09,prix du pétrole,a1e6d716e898,1
+fr09,prix du pétrole,8f88432546dd,1
+fr09,prix du pétrole,860d76b15094,1
+fr09,prix du pétrole,8ab18f0c444c,1
+fr09,prix du pétrole,5dcf0a039cd4,0
+fr09,prix du pétrole,46c844fd99bb,0
+fr10,tunnels Kherrata Béjaïa,11c8987aec76,0
+fr10,tunnels Kherrata Béjaïa,a73f7adec488,0
+fr10,tunnels Kherrata Béjaïa,d06c7038e10c,0
+fr10,tunnels Kherrata Béjaïa,a48d18af5f50,1
+fr10,tunnels Kherrata Béjaïa,22f9188f9363,0
+fr10,tunnels Kherrata Béjaïa,7d1956323d59,0
+fr10,tunnels Kherrata Béjaïa,d63e8f7e3a1c,0
+fr10,tunnels Kherrata Béjaïa,7b08321327ab,0
+fr10,tunnels Kherrata Béjaïa,f1f326c32d82,0
+fr10,tunnels Kherrata Béjaïa,6320ae00c730,0
+fr10,tunnels Kherrata Béjaïa,21893f6e4f66,0
+fr10,tunnels Kherrata Béjaïa,bc31a676127d,0
+fr10,tunnels Kherrata Béjaïa,23047a7ba48e,0
+fr10,tunnels Kherrata Béjaïa,5eb7d6943071,0
